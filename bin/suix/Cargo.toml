@@ -13,10 +13,19 @@ description = "Sui blockchain CLI: vanity address generation, JSON-RPC, and nati
 default-run = "suix"
 
 [dependencies]
+bcs.workspace = true
 clap = { workspace = true, features = ["derive"] }
+clap_complete.workspace = true
 color-eyre.workspace = true
 eyre.workspace = true
+fastcrypto.workspace = true
 grpc.workspace = true
+hex.workspace = true
+keystore.workspace = true
+reqwest = { workspace = true, features = ["json"] }
 rpc.workspace = true
+serde_json.workspace = true
+sui-keys.workspace = true
+sui-types.workspace = true
 tokio = { workspace = true, features = ["full"] }
 vanity.workspace = true
