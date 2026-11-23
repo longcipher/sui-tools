@@ -59,6 +59,10 @@ clippy-all:
 # Tests
 # ============================================================
 
+# Run the prek commit hooks on every tracked file (requires prek)
+hooks:
+  prek run --all-files
+
 # Run the workspace test suite
 test:
   cargo test --workspace
